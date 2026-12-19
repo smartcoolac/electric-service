@@ -3,7 +3,7 @@
 
 document.addEventListener("DOMContentLoaded", function () {
 
-  const WHATSAPP_NUMBER = "918002911332";
+  const WHATSAPP_NUMBER = "918969330977";
 
   const menuBtn = document.getElementById("menuBtn");
   const navLinks = document.getElementById("navLinks");
